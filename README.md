@@ -1,137 +1,125 @@
 <div align="center">
 
-```
-██████╗ ██████╗  █████╗ ████████╗██╗   ██╗██╗   ██╗███████╗██╗  ██╗
-██╔══██╗██╔══██╗██╔══██╗╚══██╔══╝╚██╗ ██╔╝██║   ██║██╔════╝██║  ██║
-██████╔╝██████╔╝███████║   ██║    ╚████╔╝ ██║   ██║███████╗███████║
-██╔═══╝ ██╔══██╗██╔══██║   ██║     ╚██╔╝  ██║   ██║╚════██║██╔══██║
-██║     ██║  ██║██║  ██║   ██║      ██║   ╚██████╔╝███████║██║  ██║
-╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝      ╚═╝    ╚═════╝ ╚══════╝╚═╝  ╚═╝
-```
+# Pratyush Tiwari
 
-### CS Undergrad  ·  SDE Intern  ·  Full-Stack Builder
+### AI / Product Engineer building intelligent systems, modern interaction workflows, and scalable digital experiences.
 
-*B.Tech CS (Data Science) @ SRMCEM · GPA 8.11 · Graduating 2027*
+Focused on product architecture, AI-powered workflows, frontend systems, and creating software that feels intentional.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-pratyushtiwari/)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@PratyushTiwari-cr8)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nofoundry/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pratyushtiwari446@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=CR-8&style=flat-square&color=0e75b6)](https://github.com/CR-8)
+<br/>
+
+<a href="https://your-portfolio-link.com">Portfolio</a> •
+<a href="https://www.linkedin.com/in/-pratyushtiwari/">LinkedIn</a> •
+<a href="https://www.youtube.com/@PratyushTiwari-cr8">YouTube</a> •
+<a href="https://www.instagram.com/nofoundry/">Instagram</a> •
+<a href="mailto:pratyushtiwari446@gmail.com">Email</a>
 
 </div>
 
 ---
 
-## `$ whoami`
+# Selected Projects
 
-```yaml
-name:     Pratyush Tiwari
-status:   CS Undergrad  →  B.Tech CS (Data Science), 2027
-role:     SDE Intern @ Matrix Innovation  (Dec 2024 – Feb 2026)
-location: Lucknow, India
+## <a href="https://github.com/CR-8/Notch">Notch</a>
 
-shipped:
-  - Gantavya   →  event registration + payments platform  (150+ attendees)
-  - Chronicle  →  docs platform with 95+ Lighthouse score
-  - NEOM India →  e-commerce with Razorpay + logistics APIs
-  - Lumi       →  AI-powered UI analyzer using Gemini API
+AI-powered local-first knowledge operating system focused on semantic retrieval, RAG workflows, browser-native intelligence, and offline-first research infrastructure.
 
-grinding:
-  - DSA        →  arrays, trees, graphs, DP, sliding window
-  - OS         →  processes, threads, scheduling, memory mgmt
-  - CN         →  TCP/IP, DNS, HTTP/S, sockets, routing
-  - COA        →  CPU pipeline, cache, memory hierarchy
-  - System Design → HLD, LLD, distributed systems
+### Highlights
+- Local embeddings with ONNX/WASM
+- Browser extension architecture
+- RAG-based semantic querying
+- IndexedDB persistence layer
+- Multi-provider LLM orchestration
+- Privacy-focused workflow design
 
-vibe: build things → break things → understand why → repeat 🔁
-```
+**Stack:** Next.js • TypeScript • IndexedDB • ONNX • AI APIs
 
 ---
 
-## 💼 Experience
+## <a href="https://github.com/CR-8/Morbius">Morbius</a>
 
-**Software Development Engineer Intern** · [Matrix Innovation](https://matrix.com) · *Dec 2024 – Feb 2026 · Remote*
+AI-powered outbound communication infrastructure combining voice agents, CRM orchestration, analytics workflows, and distributed backend systems.
 
-- Shipped full-stack features with **Next.js 15/16**, **TypeScript**, deployed on **AWS**, **GCP**, and **Vercel**
-- Built internal dashboards with real-time data feeds, auth, and role-based access control
-- Maintained **CI/CD pipelines** via GitHub Actions with automated testing and PR review workflows
-- Worked in **Agile SDLC** — sprint planning, performance profiling, security optimization, iterative deploys
+### Highlights
+- AI conversational workflows
+- Twilio telephony orchestration
+- Gemini + ElevenLabs integration
+- DAG-based analytics pipeline
+- CRM infrastructure architecture
+- Async webhook systems
 
----
-
-## 🚀 Projects
-
-| Project | Stack | Highlight |
-|---|---|---|
-| **[Gantavya](https://gantavya.roboticsclubsrmcem.in)** — Event Registration | Next.js 16, Supabase, Razorpay | 150+ attendees, QR pass gen, real-time DB, zero downtime |
-| **[Chronicle](https://learn.roboticsclubsrmcem.in)** — Docs Platform | Next.js 16, Fumadocs, MDX | 95+ Lighthouse, fuzzy search, nested dynamic routing |
-| **[NEOM India](https://neomindia.co.in)** — E-Commerce | Next.js, REST APIs, SQL | SSR cart + checkout, Razorpay webhooks, logistics APIs |
-| **[Lumi](https://lumi-kohl.vercel.app)** — AI UI Analyzer | Next.js 16, Gemini API, WCAG | Serverless AI pipeline, accessibility + layout scoring |
+**Stack:** React • Flask • MongoDB • Twilio • Gemini • ElevenLabs
 
 ---
 
-## 🌱 Currently Grinding
+## <a href="https://github.com/CR-8/faceless">faceless</a>
 
-> Fundamentals first — the stuff that separates builders from engineers
+AI-powered creator platform exploring visual storytelling, interaction systems, and scalable frontend product architecture.
 
-| Subject | Focus Areas | Status |
-|---|---|---|
-| **DSA** | Arrays, Trees, Graphs, DP, Sliding Window | 🔄 Active |
-| **OS** | Processes, Threads, Scheduling, Memory Mgmt | 📖 Learning |
-| **Computer Networks** | TCP/IP, DNS, HTTP/S, Sockets, Routing | 📖 Learning |
-| **COA** | CPU Pipeline, Cache, Memory Hierarchy | 📖 Learning |
-| **System Design** | HLD, LLD, Distributed Systems, CAP theorem | 🔄 Active |
-| **DBMS** | Normalization, Indexing, Transactions, ACID | 🔜 Next |
+Focused on product identity, creator workflows, and modern interface systems.
+
+**Stack:** Next.js • TypeScript • TailwindCSS • AI APIs
 
 ---
 
-## 🛠 Tech Stack
+## <a href="https://github.com/CR-8/portfolio">portfolio</a>
 
-**Frontend**
+Personal design-engineering portfolio exploring minimal interaction systems, restrained motion design, and modern frontend craftsmanship.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Shadcn UI](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![MDX](https://img.shields.io/badge/MDX-1B1F24?style=flat-square&logo=mdx&logoColor=white)
+Built as an evolving experimentation space for interface design and product presentation.
 
-**Backend**
-
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900)
-![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+**Stack:** Next.js • TailwindCSS • Framer Motion
 
 ---
 
-## 🏆 Achievements
+# Experience
 
-- 🥇 **Hackathon Winner** — 1st place
-- 🥉 **Ideathon** — 3rd Place
-- 💻 **Coding Competition** — Rank 11 / 125
-- 🤖 **Robotics Event** — Rank 3 for innovative idea
-- 🔬 **Data Science & ML Bootcamp** — 10-day training, SRMCEM
+## Software Development Engineer  
+### Matrix Innovation · Remote  
+*Dec 2024 — Present*
+
+- Built production-grade frontend systems using Next.js and TypeScript
+- Developed internal platforms with RBAC, authentication, and real-time workflows
+- Worked across AWS, GCP, and Vercel deployment pipelines
+- Maintained CI/CD workflows and iterative production deployments
+- Contributed to scalable dashboard systems and operational tooling
 
 ---
+
+# Current Focus
+
+- AI-powered workflow systems
+- Product-focused frontend engineering
+- Interaction architecture & motion systems
+- Scalable application design
+- Deepening systems & CS fundamentals
+
+---
+
+# Tech Stack
+
+### Frontend
+`Next.js` `React` `TypeScript` `TailwindCSS` `Framer Motion` `shadcn/ui`
+
+### Backend
+`Node.js` `Express` `Flask` `PostgreSQL` `MongoDB` `Supabase`
+
+### AI / Infrastructure
+`RAG` `ONNX` `Gemini API` `Docker` `AWS` `Cloudflare` `GitHub Actions`
+
+---
+
+# Other Work
+
+| Project | Description |
+|---|---|
+| <a href="https://learn.roboticsclubsrmcem.in">Chronicle</a> | Documentation platform built with MDX and modern content architecture |
+| <a href="https://neomindia.co.in">NEOM India</a> | E-commerce platform with payment workflows and logistics integrations |
+| <a href="https://lumi-kohl.vercel.app">Lumi</a> | AI-powered UI analyzer focused on accessibility and layout intelligence |
+| <a href="https://github.com/CR-8/robotics-club">robotics-club</a> | Platform for managing robotics community operations and events |
+
+---
+
 
 ## 📊 GitHub Stats
 
@@ -163,8 +151,6 @@ vibe: build things → break things → understand why → repeat 🔁
 
 <div align="center">
 
-*"First make it work. Then make it right. Then make it fast."*
-
-**Always learning. Always building. Open to collaborate — let's connect! 🤝**
+### Building systems, not just projects.
 
 </div>
