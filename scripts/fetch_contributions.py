@@ -14,7 +14,7 @@ class Parser(HTMLParser):
         a = dict(attrs)
         day = a.get("data-date") or a.get("data-day")
         count = a.get("data-count")
-        if day and count is not None and re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", day):
+        if day and count is not None and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
             try: self.days[day] = int(count)
             except ValueError: pass
 
@@ -28,5 +28,5 @@ if len(parser.days) < 100:
     raise RuntimeError("Contribution layout changed; refusing to overwrite data")
 output = ROOT / "data" / "contributions.json"
 output.parent.mkdir(parents=True, exist_ok=True)
-output.write_text(json.dumps({"source":url,"fetched_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"days":[{"date":d,"count":n} for d,n in sorted(parser.days.items())]},indent=2)+"\\n")
+output.write_text(json.dumps({"source":url,"fetched_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"days":[{"date":d,"count":n} for d,n in sorted(parser.days.items())]},indent=2)+"\n")
 print("Found",len(parser.days),"contribution dates")
