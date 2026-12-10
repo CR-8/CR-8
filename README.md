@@ -1,156 +1,62 @@
 <div align="center">
 
-# Pratyush Tiwari
+<img src="./cards/hero.svg" width="100%" alt="Pratyush Tiwari — AI and product engineer building intelligent systems and developer tools" />
 
-### AI / Product Engineer building intelligent systems, modern interaction workflows, and scalable digital experiences.
+<a href="https://github.com/CR-8?tab=repositories"><img src="./cards/systems.svg" width="32%" alt="Systems engineering" /></a> <a href="#selected-work"><img src="./cards/products.svg" width="32%" alt="Products" /></a> <a href="https://github.com/CR-8/portfolio"><img src="./cards/design.svg" width="32%" alt="Design engineering" /></a>
 
-Focused on product architecture, AI-powered workflows, frontend systems, and creating software that feels intentional.
-
-<br/>
-
-<a href="https://your-portfolio-link.com">Portfolio</a> •
-<a href="https://www.linkedin.com/in/-pratyushtiwari/">LinkedIn</a> •
-<a href="https://www.youtube.com/@PratyushTiwari-cr8">YouTube</a> •
-<a href="https://www.instagram.com/nofoundry/">Instagram</a> •
-<a href="mailto:pratyushtiwari446@gmail.com">Email</a>
+**[GitHub](https://github.com/CR-8)** · **[LinkedIn](https://www.linkedin.com/in/-pratyushtiwari/)** · **[YouTube](https://www.youtube.com/@PratyushTiwari-cr8)** · **[Email](mailto:pratyushtiwari446@gmail.com)**
 
 </div>
 
----
+## The work
 
-# Selected Projects
+I build across **AI systems, developer infrastructure, and product engineering** — from offline inference on small computers to agent orchestration, private research tools, and accessible user experiences.
 
-## <a href="https://github.com/CR-8/Notch">Notch</a>
+Recent genomics-oriented engineering contributions include [traceable ACMG evidence](https://github.com/GeneGeniusinc/Genegenius-backend/pull/636), [transcript-aware variant annotation](https://github.com/GeneGeniusinc/Genegenius-backend/pull/506), and [release provenance](https://github.com/GeneGeniusinc/Genegenius-backend/pull/632). My priorities: **correctness, explainability, and software that is useful in practice.**
 
-AI-powered local-first knowledge operating system focused on semantic retrieval, RAG workflows, browser-native intelligence, and offline-first research infrastructure.
-
-### Highlights
-- Local embeddings with ONNX/WASM
-- Browser extension architecture
-- RAG-based semantic querying
-- IndexedDB persistence layer
-- Multi-provider LLM orchestration
-- Privacy-focused workflow design
-
-**Stack:** Next.js • TypeScript • IndexedDB • ONNX • AI APIs
-
----
-
-## <a href="https://github.com/CR-8/Morbius">Morbius</a>
-
-AI-powered outbound communication infrastructure combining voice agents, CRM orchestration, analytics workflows, and distributed backend systems.
-
-### Highlights
-- AI conversational workflows
-- Twilio telephony orchestration
-- Gemini + ElevenLabs integration
-- DAG-based analytics pipeline
-- CRM infrastructure architecture
-- Async webhook systems
-
-**Stack:** React • Flask • MongoDB • Twilio • Gemini • ElevenLabs
-
----
-
-## <a href="https://github.com/CR-8/faceless">faceless</a>
-
-AI-powered creator platform exploring visual storytelling, interaction systems, and scalable frontend product architecture.
-
-Focused on product identity, creator workflows, and modern interface systems.
-
-**Stack:** Next.js • TypeScript • TailwindCSS • AI APIs
-
----
-
-## <a href="https://github.com/CR-8/portfolio">portfolio</a>
-
-Personal design-engineering portfolio exploring minimal interaction systems, restrained motion design, and modern frontend craftsmanship.
-
-Built as an evolving experimentation space for interface design and product presentation.
-
-**Stack:** Next.js • TailwindCSS • Framer Motion
-
----
-
-# Experience
-
-## Software Development Engineer  
-### Matrix Innovation · Remote  
-*Dec 2024 — Present*
-
-- Built production-grade frontend systems using Next.js and TypeScript
-- Developed internal platforms with RBAC, authentication, and real-time workflows
-- Worked across AWS, GCP, and Vercel deployment pipelines
-- Maintained CI/CD workflows and iterative production deployments
-- Contributed to scalable dashboard systems and operational tooling
-
----
-
-# Current Focus
-
-- AI-powered workflow systems
-- Product-focused frontend engineering
-- Interaction architecture & motion systems
-- Scalable application design
-- Deepening systems & CS fundamentals
-
----
-
-# Tech Stack
-
-### Frontend
-`Next.js` `React` `TypeScript` `TailwindCSS` `Framer Motion` `shadcn/ui`
-
-### Backend
-`Node.js` `Express` `Flask` `PostgreSQL` `MongoDB` `Supabase`
-
-### AI / Infrastructure
-`RAG` `ONNX` `Gemini API` `Docker` `AWS` `Cloudflare` `GitHub Actions`
-
----
-
-# Other Work
-
-| Project | Description |
-|---|---|
-| <a href="https://learn.roboticsclubsrmcem.in">Chronicle</a> | Documentation platform built with MDX and modern content architecture |
-| <a href="https://neomindia.co.in">NEOM India</a> | E-commerce platform with payment workflows and logistics integrations |
-| <a href="https://lumi-kohl.vercel.app">Lumi</a> | AI-powered UI analyzer focused on accessibility and layout intelligence |
-| <a href="https://github.com/CR-8/robotics-club">robotics-club</a> | Platform for managing robotics community operations and events |
-
----
-
-
-## 📊 GitHub Stats
+<a id="selected-work"></a>
+### Selected work
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=CR-8&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CR-8&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
+<a href="https://github.com/CR-8/ccsm-Claude_Code_Session_Manager-"><img src="./cards/ccsm.svg" width="49%" alt="CCSM: terminal coding-agent harness" /></a> <a href="https://github.com/CR-8/GateMoE"><img src="./cards/gatemoe.svg" width="49%" alt="GateMoE: offline learning platform" /></a>
+<a href="https://github.com/CR-8/Notch"><img src="./cards/notch.svg" width="49%" alt="Notch: local-first research workspace" /></a> <a href="https://github.com/CR-8/aws-inspect"><img src="./cards/ghost.svg" width="49%" alt="Ghost AI: collaborative architecture canvas" /></a>
+<a href="https://github.com/CR-8/lumi"><img src="./cards/lumi.svg" width="49%" alt="Lumi: accessibility analysis" /></a> <a href="https://github.com/CR-8/Morbius"><img src="./cards/morbius.svg" width="49%" alt="Callwise AI: outbound voice agents" /></a>
 </div>
 
-<div align="center">
+<details>
+<summary><b>More projects & explorations</b></summary>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=CR-8&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+- **[Symph](https://github.com/CR-8/symph)** — self-hosted media streaming, plugins, and server management.
+- **[Faceless](https://github.com/CR-8/faceless)** — creator platform and frontend experimentation.
+- **[Chronicle](https://github.com/CR-8/chronicle)** — MDX learning and documentation platform.
+- **[Robotics Club](https://github.com/CR-8/robotics-club)** — community operations and engineering.
+- **[Portfolio](https://github.com/CR-8/portfolio)** — design-engineering experiments.
+- **[All repositories](https://github.com/CR-8?tab=repositories)** — more prototypes, tools, and research.
 
-</div>
+</details>
 
----
+### How I build
 
-## 📈 Contribution Graph
+| Area | Tools & interests |
+| :--- | :--- |
+| **Product & UI** | TypeScript, React, Next.js, Tailwind CSS, accessibility, motion |
+| **AI & agents** | Python, LLM orchestration, RAG, local inference, model routing, evaluation |
+| **Backend** | FastAPI / Flask, Node.js, PostgreSQL, MongoDB, API design |
+| **Infrastructure** | Docker, GitHub Actions, AWS, GCP, Linux, edge deployment |
+| **Principles** | Reproducibility, provenance, privacy, and measurable behavior |
 
-<div align="center">
+### Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CR-8&theme=tokyo-night&hide_border=true&area=true)](https://github.com/CR-8)
+<p align="center"><img src="https://ghchart.rshah.org/71e5de/CR-8" width="100%" alt="CR-8 GitHub public contribution calendar" /></p>
 
-</div>
+<sub>A scheduled GitHub Action can generate a self-hosted contribution SVG using public GitHub data. The external graph above remains visible until the generated graphic is reviewed and substituted.</sub>
 
 ---
 
 <div align="center">
 
-### Building systems, not just projects.
+**Building systems, not just projects.**
+
+[Get in touch](mailto:pratyushtiwari446@gmail.com) · [Explore the code](https://github.com/CR-8?tab=repositories)
 
 </div>
